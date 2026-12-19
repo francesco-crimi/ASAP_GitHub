@@ -1,0 +1,20 @@
+# Risultati prodotti dagli script (possono pesare diversi GB)
+risultati/*
+!risultati/.gitkeep
+
+# File temporanei e di lavoro di MATLAB
+*.asv
+*.mat
+slprj/
+
+# File di lavoro di CPLEX
+*.lp
+*.sol
+*.mst
+*.log
+
+# File di sistema e di Excel aperto
+~$*
+desktop.ini
+Thumbs.db
+.DS_Store
